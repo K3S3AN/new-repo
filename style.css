@@ -6,3 +6,9 @@ header {
     text-align: center;
     padding: 1em;
 }
+
+nav {
+    margin: 0;
+    padding: 1em;
+    background-color: #f2f2f2;
+}
